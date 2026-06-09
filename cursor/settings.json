@@ -1,0 +1,511 @@
+{
+	"editor.fontFamily": "Zed Mono Expanded, Fira Code, JetBrains Mono Light, Fira Code",
+	"editor.tokenColorCustomizations": {
+		"textMateRules": [
+			{
+				"scope": [
+					"comment",
+					"function",
+					"entity.name.type.class",
+					"constant",
+					"storage",
+					"keyword"
+				],
+				"settings": {
+					"fontStyle": "italic"
+				}
+			}
+		]
+	},
+	"editor.fontLigatures": true,
+	"editor.fontSize": 16,
+	"editor.suggestFontSize": 15,
+	"editor.suggestLineHeight": 30,
+	"terminal.integrated.lineHeight": 1.8,
+	"editor.fontWeight": 300,
+	"editor.wordWrap": "on",
+	"editor.unicodeHighlight.invisibleCharacters": false,
+	"editor.unicodeHighlight.ambiguousCharacters": false,
+	"editor.inlineSuggest.enabled": true,
+	"editor.multiCursorModifier": "ctrlCmd",
+	"editor.detectIndentation": false,
+	"editor.tabSize": 2,
+	"editor.wrappingStrategy": "advanced",
+	"editor.cursorBlinking": "expand",
+	"editor.cursorSmoothCaretAnimation": "on",
+	"editor.smoothScrolling": true,
+	"editor.guides.bracketPairsHorizontal": true,
+	"editor.bracketPairColorization.enabled": true,
+	"editor.suggest.snippetsPreventQuickSuggestions": false,
+	"editor.acceptSuggestionOnEnter": "smart",
+	"editor.suggest.insertMode": "replace",
+	"editor.autoClosingBrackets": "beforeWhitespace",
+	"editor.autoClosingDelete": "always",
+	"editor.autoClosingOvertype": "always",
+	"editor.autoClosingQuotes": "always",
+	"editor.quickSuggestions": {
+		"strings": "on"
+	},
+	"editor.fontVariations": false,
+	"explorer.compactFolders": false,
+	"editor.dragAndDrop": false,
+	"editor.guides.bracketPairs": "active",
+	"editor.copyWithSyntaxHighlighting": false,
+	"editor.minimap.enabled": false,
+	"editor.formatOnType": false,
+	"editor.emptySelectionClipboard": false,
+	"workbench.editor.enablePreview": false,
+	"window.newWindowDimensions": "inherit",
+	"files.trimTrailingWhitespace": true,
+	"diffEditor.renderSideBySide": false,
+	"editor.snippetSuggestions": "top",
+	"window.nativeFullScreen": true,
+	"files.insertFinalNewline": true,
+	"files.trimFinalNewlines": true,
+	"editor.lineNumbers": "on",
+	"editor.semanticHighlighting.enabled": false,
+	"editor.guides.indentation": false,
+	"editor.inlineSuggest.suppressSuggestions": true,
+	"scm.diffDecorations": "none",
+	"editor.hover.delay": 100,
+	"editor.hover.enabled": true,
+	"editor.insertSpaces": true,
+	"editor.matchBrackets": "never",
+	"workbench.tips.enabled": false,
+	"editor.colorDecorators": false,
+	"git.decorations.enabled": false,
+	"workbench.startupEditor": "none",
+	"editor.lightbulb.enabled": "off",
+	"editor.overviewRulerBorder": false,
+	"editor.renderLineHighlight": "line",
+	"editor.occurrencesHighlight": "off",
+	"problems.decorations.enabled": false,
+	"editor.renderControlCharacters": false,
+	"editor.hideCursorInOverviewRuler": true,
+	"editor.gotoLocation.multipleReferences": "goto",
+	"editor.gotoLocation.multipleDefinitions": "goto",
+	"editor.gotoLocation.multipleDeclarations": "goto",
+	"workbench.editor.enablePreviewFromQuickOpen": false,
+	"editor.gotoLocation.multipleImplementations": "goto",
+	"editor.gotoLocation.multipleTypeDefinitions": "goto",
+	"javascript.format.semicolons": "remove",
+	"typescript.format.semicolons": "remove",
+	"typescript.locale": "zh-CN",
+	"typescript.preferences.preferTypeOnlyAutoImports": true,
+	"typescript.preferences.includePackageJsonAutoImports": "on",
+	"javascript.suggest.autoImports": true,
+	"typescript.suggest.autoImports": true,
+	"terminal.integrated.fontSize": 16,
+	"terminal.integrated.fontFamily": "'Fira Code','霞鹜文楷'",
+	"terminal.integrated.env.osx": {},
+	"terminal.integrated.smoothScrolling": true,
+	"liveServer.settings.donotShowInfoMsg": true,
+	"liveServer.settings.donotVerifyTags": true,
+	"editor.formatOnPaste": false,
+	"editor.formatOnSave": true,
+	"editor.codeActionsOnSave": {
+		"source.fixAll.eslint": "explicit",
+		"source.fixAll.biome": "explicit",
+		"source.organizeImports.biome": "explicit"
+	},
+	"editor.defaultFormatter": "biomejs.biome",
+	"[javascript]": {
+		"editor.defaultFormatter": "biomejs.biome"
+	},
+	"[typescript]": {
+		"editor.defaultFormatter": "biomejs.biome"
+	},
+	"[prisma]": {
+		"editor.defaultFormatter": "Prisma.prisma"
+	},
+	"workbench.tree.indent": 21,
+	"workbench.list.smoothScrolling": true,
+	"workbench.editor.customLabels.patterns": {
+		"**/src/app/**/layout.tsx": "${dirname}/layout.tsx",
+		"**/src/app/**/page.tsx": "${dirname}/page.tsx",
+		"**/src/app/**/route.tsx": "${dirname}/route.tsx",
+		"**/src/app/**/default.tsx": "${dirname}/default.tsx",
+		"**/src/app/**/template.tsx": "${dirname}/template.tsx",
+		"**/src/app/**/loading.tsx": "${dirname}/loading.tsx",
+		"**/src/**/index.ts": "${dirname}/index.ts",
+		"**/src/**/index.tsx": "${dirname}/index.tsx"
+	},
+	"emmet.includeLanguages": {
+		"postcss": "css"
+	},
+	"files.associations": {
+		"*.css": "tailwindcss",
+		".jsx": "tailwindcss",
+		".tsx": "tailwindcss",
+		"*.wxss": "css",
+		"*.wxml": "html",
+		"*.svg": "html",
+		"*.xml": "html",
+		"*.wxs": "javascript",
+		"*.cjson": "jsonc",
+		"*.json": "jsonc"
+	},
+	"tailwindCSS.files.exclude": ["**/*.js"],
+	"tailwindCSS.experimental.classRegex": [
+		["clsx\\(([^)]*)\\)"],
+		["cva\\(([^)]*)\\)", "[\"'`]([^\"'`]*).*?[\"'`]"],
+		["lintClassnames\\(([^)]*)\\)", "[\"'`]([^\"'`]*).*?[\"'`]"],
+		["class[Nn]ames\\(([^)]*)\\)", "(?:'|\"|`)([^']*)(?:'|\"|`)"],
+		["cx\\(([^)]*)\\)", "(?:'|\"|`)([^']*)(?:'|\"|`)"],
+		[
+			"cva\\(([^)(]*(?:\\([^)(]*(?:\\([^)(]*(?:\\([^)(]*\\)[^)(]*)*\\)[^)(]*)*\\)[^)(]*)*)\\)",
+			"'([^']*)'"
+		],
+		[
+			"cva\\(([^)(]*(?:\\([^)(]*(?:\\([^)(]*(?:\\([^)(]*\\)[^)(]*)*\\)[^)(]*)*\\)[^)(]*)*)\\)",
+			"\"([^\"]*)\""
+		],
+		[
+			"cva\\(([^)(]*(?:\\([^)(]*(?:\\([^)(]*(?:\\([^)(]*\\)[^)(]*)*\\)[^)(]*)*\\)[^)(]*)*)\\)",
+			"`([^`]*)`"
+		],
+		["styled\\(.+,([^)]*)\\)", "[\"'`]([^\"'`]*).*?[\"'`]"],
+		["styled\\(.+, .+,([^)]*)\\)", "[\"'`]([^\"'`]*).*?[\"'`]"],
+		["variants\\(([^)]*)\\)", "[\"'`]([^\"'`]*).*?[\"'`]"],
+		["clsx\\(([^)]*)\\)", "[\"'`]([^\"'`]*).*?[\"'`]"]
+	],
+	"tailwindCSS.classAttributes": [
+		"class",
+		"className",
+		"ngClass",
+		"enter",
+		"enterFrom",
+		"enterTo",
+		"leave",
+		"leaveFrom",
+		"leaveTo",
+		"ngClass",
+		"style",
+		"classNames"
+	],
+	"search.useIgnoreFiles": false,
+	"search.followSymlinks": false,
+	"search.exclude": {
+		"**/.DS_Store": true,
+		"**/.git": true,
+		"**/.gitignore": true,
+		"**/.history": true,
+		"**/.idea": true,
+		"**/.next": true,
+		"**/.svn": true,
+		"**/.vscode": true,
+		"**/build": true,
+		"**/dist": true,
+		"**/output": true,
+		"**/.wxt": true,
+		"**/.output": true,
+		"**/node_modules": true,
+		"**/package-lock.json": true,
+		"**/pnpm-lock.yaml": true,
+		"**/prisma": true,
+		"**/public": true,
+		"**/tmp": true,
+		"**/yarn.lock": true,
+		".langgraph_api": true,
+		".venv": true,
+		"tsconfig.tsbuildinfo": true,
+		".source": true,
+		"**/bun.lock": true,
+		"**/.claude": true,
+		"**/.intlayer": true,
+		".content-collections": true,
+		"**/.trellis": true,
+		"**/.yarn": true,
+		"**/.contentlayer": true,
+		"**/.agents": true
+	},
+	"cSpell.userWords": [
+		"Antd",
+		"Feishu",
+		"jayden",
+		"molywork",
+		"nums",
+		"Plasmo",
+		"sider",
+		"supabase",
+		"VITE"
+	],
+	"http.proxySupport": "on",
+	"files.exclude": {
+		"": true
+	},
+	"i18n-ally.displayLanguage": "en",
+	"diffEditor.ignoreTrimWhitespace": true,
+	"jestrunner.jestCommand": "npm run test --",
+	"jestrunner.debugOptions": {
+		"runtimeExecutable": "${workspaceRoot}/node_modules/.bin/react-scripts",
+		"runtimeArgs": [
+			"test",
+			"${fileBasename}",
+			"--runInBand",
+			"--no-cache",
+			"--watchAll=false",
+			"--color"
+		]
+	},
+	"codesnap.showLineNumbers": true,
+	"codesnap.roundedCorners": true,
+	"material-icon-theme.files.color": "#42a5f5",
+	"workbench.tree.enableStickyScroll": false,
+	"workbench.colorCustomizations": {
+		"editor.selectionBackground": "#74c7ec80",
+		"editor.selectionHighlightBackground": "#74c7ec40",
+		"editor.inactiveSelectionBackground": "#74c7ec60",
+		"editor.wordHighlightBackground": "#74c7ec30",
+		"editor.wordHighlightStrongBackground": "#74c7ec50",
+		"editor.findMatchBackground": "#74c7ec60",
+		"editor.findMatchHighlightBackground": "#74c7ec40",
+		"editor.lineHighlightBackground": "#74c7ec15",
+		"editor.hoverHighlightBackground": "#74c7ec30"
+	},
+	"terminal.integrated.cursorStyle": "line",
+	"terminal.integrated.cursorBlinking": true,
+	"security.workspace.trust.untrustedFiles": "open",
+	"editor.cursorWidth": 2,
+	"breadcrumbs.symbolPath": "off",
+	"breadcrumbs.filePath": "on",
+	"git.followTagsWhenSync": true,
+	"remote.extensionKind": {
+		"GitHub.copilot": ["ui"],
+		"github.copilot-chat": ["ui"]
+	},
+	"github.copilot.enable": {
+		"*": false,
+		"plaintext": false,
+		"markdown": false,
+		"scminput": false
+	},
+	"workbench.iconTheme": "material-icon-theme",
+	"workbench.editor.wrapTabs": true,
+	"eslint.validate": [
+		"javascript",
+		"javascriptreact",
+		"typescript",
+		"typescriptreact",
+		"vue",
+		"html",
+		"markdown",
+		"json",
+		"jsonc",
+		"yaml",
+		"toml",
+		"xml",
+		"gql",
+		"graphql",
+		"astro",
+		"svelte",
+		"css",
+		"less",
+		"scss",
+		"pcss",
+		"postcss"
+	],
+	"typescript.updateImportsOnFileMove.enabled": "always",
+	"labuladong-leetcode.filePath": {
+		"python": {
+			"folder": "leetcode/editor/${endpointType}",
+			"filename": "${kebab-case-name}.${ext}"
+		},
+		"python3": {
+			"folder": "leetcode/editor/${endpointType}",
+			"filename": "${kebab-case-name}.${ext}"
+		},
+		"javascript": {
+			"folder": "leetcode/editor/${endpointType}",
+			"filename": "${kebab-case-name}.${ext}"
+		},
+		"cpp": {
+			"folder": "leetcode/editor/${endpointType}",
+			"filename": "${kebab-case-name}.${ext}"
+		},
+		"golang": {
+			"folder": "leetcode/editor/${endpointType}",
+			"filename": "${snake_case_name}_test.${ext}"
+		},
+		"java": {
+			"folder": "src/main/java/leetcode/editor/${endpointType}",
+			"filename": "${PascalCaseName}.${ext}"
+		},
+		"default": {
+			"folder": "",
+			"filename": "${id}.${kebab-case-name}.${ext}"
+		}
+	},
+	"labuladong-leetcode.siteCookie": "4f6dc278-0232-4729-8d25-be5bc7a79910",
+	"labuladong-leetcode.customCodeTemplate": "import {ListNode} from \"../common/listNode.js\";\nimport {TreeNode} from \"../common/treeNode.js\";\n\n${question.code}\n\n// your test code here",
+	"labuladong-leetcode.workspaceFolder": "/Users/jayden/code/start-code/lc-plugin-template/js-template",
+	"workbench.colorTheme": "Default Dark Modern",
+	"labuladong-leetcode.hint.configWebviewMarkdown": false,
+	"labuladong-leetcode.defaultLanguage": "javascript",
+	"labuladong-leetcode.hint.commandShortcut": false,
+	"labuladong-leetcode.hint.commentDescription": false,
+	"cursor.cpp.disabledLanguages": ["plaintext", "markdown", "scminput"],
+	"docker.extension.dockerEngineAvailabilityPrompt": false,
+	"gitlens.advanced.messages": {
+		"suppressCommitNotFoundWarning": true
+	},
+	"terminal.integrated.inheritEnv": false,
+	"docker.extension.enableComposeLanguageServer": false,
+	"github.copilot.chat.commitMessageGeneration.instructions": [
+		{
+			"text": "Use conventional commit format: type(scope): description."
+		},
+		{
+			"text": "Use imperative mood: 'Add feature' not 'Added feature'."
+		},
+		{
+			"text": "Keep subject line under 50 characters."
+		},
+		{
+			"text": "Use English to describe the changes."
+		}
+	],
+	"extensions.gallery.serviceUrl": "https://marketplace.visualstudio.com/_apis/public/gallery",
+	"git.confirmSync": false,
+	"[dockercompose]": {
+		"editor.insertSpaces": true,
+		"editor.tabSize": 2,
+		"editor.autoIndent": "advanced",
+		"editor.defaultFormatter": "redhat.vscode-yaml"
+	},
+	"[github-actions-workflow]": {
+		"editor.defaultFormatter": "redhat.vscode-yaml"
+	},
+	"[typescriptreact]": {
+		"editor.defaultFormatter": "biomejs.biome"
+	},
+	"accessibility.signals.notebookCellFailed": {
+		"sound": "off",
+		"announcement": "auto"
+	},
+	"accessibility.signals.notebookCellCompleted": {
+		"sound": "off",
+		"announcement": "auto"
+	},
+	"accessibility.signals.diffLineModified": {
+		"sound": "off"
+	},
+	"accessibility.signals.editsUndone": {
+		"sound": "off",
+		"announcement": "auto"
+	},
+	"accessibility.signals.positionHasError": {
+		"sound": "off",
+		"announcement": "auto"
+	},
+	"accessibility.signals.onDebugBreak": {
+		"sound": "off",
+		"announcement": "auto"
+	},
+	"accessibility.signals.progress": {
+		"sound": "off",
+		"announcement": "auto"
+	},
+	"accessibility.signals.positionHasWarning": {
+		"sound": "off",
+		"announcement": "auto"
+	},
+	"accessibility.signals.chatEditModifiedFile": {
+		"sound": "off"
+	},
+	"accessibility.signals.clear": {
+		"sound": "off",
+		"announcement": "auto"
+	},
+	"accessibility.signals.taskFailed": {
+		"sound": "off",
+		"announcement": "auto"
+	},
+	"accessibility.signals.taskCompleted": {
+		"sound": "off",
+		"announcement": "auto"
+	},
+	"accessibility.signals.lineHasError": {
+		"sound": "off",
+		"announcement": "auto"
+	},
+	"accessibility.signals.lineHasBreakpoint": {
+		"sound": "off",
+		"announcement": "auto"
+	},
+	"accessibility.signals.lineHasWarning": {
+		"sound": "off",
+		"announcement": "auto"
+	},
+	"accessibility.signals.lineHasInlineSuggestion": {
+		"sound": "off"
+	},
+	"accessibility.signals.lineHasFoldedArea": {
+		"sound": "off",
+		"announcement": "auto"
+	},
+	"accessibility.signals.noInlayHints": {
+		"sound": "off",
+		"announcement": "auto"
+	},
+	"accessibility.signals.editsKept": {
+		"sound": "off",
+		"announcement": "auto"
+	},
+	"accessibility.signals.diffLineInserted": {
+		"sound": "off"
+	},
+	"accessibility.signals.codeActionTriggered": {
+		"sound": "off"
+	},
+	"accessibility.signals.chatRequestSent": {
+		"sound": "off",
+		"announcement": "auto"
+	},
+	"accessibility.signals.diffLineDeleted": {
+		"sound": "off"
+	},
+	"accessibility.signals.chatResponseReceived": {
+		"sound": "off"
+	},
+	"accessibility.signals.codeActionApplied": {
+		"sound": "off"
+	},
+	"accessibility.signals.voiceRecordingStarted": {
+		"sound": "off"
+	},
+	"accessibility.signals.voiceRecordingStopped": {
+		"sound": "off"
+	},
+	"accessibility.signals.terminalQuickFix": {
+		"sound": "off",
+		"announcement": "auto"
+	},
+	"accessibility.signals.terminalCommandSucceeded": {
+		"sound": "off",
+		"announcement": "auto"
+	},
+	"accessibility.signals.terminalCommandFailed": {
+		"sound": "off",
+		"announcement": "auto"
+	},
+	"accessibility.signals.terminalBell": {
+		"sound": "off",
+		"announcement": "auto"
+	},
+	"editor.accessibilitySupport": "off",
+	"explorer.confirmPasteNative": false,
+	"[mdx]": {
+		"editor.defaultFormatter": "unifiedjs.vscode-mdx"
+	},
+	"claudeCode.preferredLocation": "panel",
+	"claudeCode.selectedModel": "opus[1m]",
+	"git.openRepositoryInParentFolders": "never",
+	"vs-kubernetes": {
+		"vs-kubernetes.crd-code-completion": "disabled",
+		"vscode-kubernetes.helm-path-mac": "/Users/jayden/.vs-kubernetes/tools/helm/darwin-arm64/helm",
+		"vscode-kubernetes.minikube-path-mac": "/Users/jayden/.vs-kubernetes/tools/minikube/darwin-arm64/minikube"
+	},
+	"git.enableSmartCommit": true,
+	"window.autoDetectColorScheme": false
+}
